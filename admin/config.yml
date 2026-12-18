@@ -1,13 +1,12 @@
-# For local development, use local_backend
-# For production, uncomment the github backend and comment out local_backend
+# local_backend is used only on localhost. The live site uses the GitHub backend.
 local_backend: true
 
 backend:
   name: github
-  repo: YOUR_GITHUB_USERNAME/xperience360 # Update this with your GitHub username and repo name
+  repo: JaimeV365/xperience360-src
   branch: main
   base_url: https://xperience-360.com
-  auth_endpoint: /api/auth
+  auth_endpoint: api/auth
 
 media_folder: public/images
 public_folder: /images
